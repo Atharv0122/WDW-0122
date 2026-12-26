@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment9</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        li {
+            background-color: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin: 10px 0 6px 0;
+        }
+
+        p {
+            font-size: 12px;
+            color: #555555;
+            margin: 4px 0;
+        }
+
+        b {
+            color: black;
+        }
+
+        @media (max-width: 1024px) {
+            ul {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            ul {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<!--This Code is written by Atharv Yadav of CSE4 -->
+<body>
+    <h1>Responsive Product Grid</h1>
+
+    <ul>
+        <li>
+            <img src="https://vigneto.in/cdn/shop/products/DSCF7625.jpg?v=1677693216&width=1946" alt="Product 1">
+            <h2>Product 1</h2>
+            <p>High-quality item with great features.</p>
+            <p><b>₹499</b></p>
+        </li>
+
+        <li>
+            <img src="https://images.unsplash.com/photo-1762681206108-ce20fc3cf7c2?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                alt="Product 2">
+            <h2>Product 2</h2>
+            <p>Durable and stylish for daily use.</p>
+            <p><b>₹799</b></p>
+        </li>
+
+        <li>
+            <img src="https://www.monabindia.com/cdn/shop/files/MC-1101C-1.jpg?v=1755324778&width=2048" alt="Product 3">
+            <h2>Product 3</h2>
+            <p>Lightweight and comfortable.</p>
+            <p><b>₹1,299</b></p>
+        </li>
+
+        <li>
+            <img src="https://www.bangalorewatchco.in/cdn/shop/files/Epoch_Executive_Wrist_Blue_1000x.jpg?v=1794294376"
+                alt="Product 4">
+            <h2>Product 4</h2>
+            <p>Trendy design with premium quality.</p>
+            <p><b>₹999</b></p>
+        </li>
+    </ul>
+</body>
+
+</html>
